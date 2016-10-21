@@ -4,5 +4,4 @@ Output the AST (Abstract Syntax Tree) representation of the source document as J
 
 Transform XHTML to ICML
 
-    xsltproc transform.xslt myxhtml.html > myidcml.idcml
-
+    saxon -o:myicml.icml -s:myxhtml.html transform.xslt
