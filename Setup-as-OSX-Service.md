@@ -8,3 +8,5 @@ Services are contextual workflows available throughout OS X. They accept text o
     for f in "$@"; do
         docxicml "$f"
     done
+
+**Save Location**: `~/Library/Services/`
